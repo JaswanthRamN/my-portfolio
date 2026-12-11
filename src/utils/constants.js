@@ -24,7 +24,7 @@ export const HERO = {
 export const PROJECTS = [
   {
     id: 'supply-chain-digital-twin',
-    title: 'AI-Powered Supply Chain Digital Twin',
+    title: 'Supply Chain Digital Twin',
     tagline: 'Simulating disruptions across a multi-warehouse network before they happen',
     context: 'Operations teams need to see how supplier shutdowns, demand spikes, and transfer delays ripple through inventory and fill rates before committing to a response.',
     approach: 'Built a deterministic simulation of 3 warehouses, 30 SKUs, and 5 suppliers with run-scoped KPI tables in PostgreSQL, a FastAPI service, and a Streamlit Operations Control Tower for baseline-vs-scenario comparison.',
@@ -129,7 +129,7 @@ export const PROJECTS = [
       'Engineered telemetry features that explain most of the lap-time variance',
       'Generated visualizations of predicted vs. actual lap times for session review',
     ],
-    metrics: { accuracy: 'R² 0.897', error: 'MAE 0.423 s' },
+    metrics: { 'model fit (R²)': '0.897', 'avg error (MAE)': '0.42 s' },
     stack: ['Python', 'scikit-learn', 'FastF1 API', 'Feature Engineering'],
     github: 'https://github.com/JaswanthRamN/Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season',
     highlights: ['Regression modeling', 'Telemetry analysis', 'Model evaluation'],

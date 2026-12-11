@@ -7,7 +7,9 @@ import { FaLinkedin, FaGithub, FaEnvelope, FaChevronDown } from 'react-icons/fa'
 import DataFlowCanvas from './DataFlowCanvas';
 
 function AnimatedCounter({ target, duration = 2000 }) {
-  const [count, setCount] = useState(0);
+  // Start at the real value so the server-rendered HTML (crawlers, link previews,
+  // no-JS visitors) shows the number; the animation replays it from 0 when visible.
+  const [count, setCount] = useState(() => parseInt(target.replace(/[^0-9]/g, '')));
   const [done, setDone] = useState(false);
   const ref = useRef(null);
   const hasAnimated = useRef(false);
@@ -140,6 +142,16 @@ export default function HeroSection() {
             </span>
             <span className="text-sm font-medium text-cyan-300/80 tracking-wide">Available for opportunities</span>
           </motion.div>
+
+          {/* Name */}
+          <motion.p
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="text-base md:text-lg font-semibold uppercase tracking-[0.25em] text-gray-300 mb-5"
+          >
+            {PERSONAL_INFO.name}
+          </motion.p>
 
           {/* Main Headline */}
           <motion.div
