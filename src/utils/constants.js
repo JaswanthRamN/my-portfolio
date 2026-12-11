@@ -4,7 +4,6 @@ export const PERSONAL_INFO = {
   title: 'Data Analyst',
   location: 'Baltimore, MD',
   email: 'jrnagabhy@gmail.com',
-  phone: '+1(443)540-4434',
   linkedin: 'https://www.linkedin.com/in/jaswanth-ram-nagabhyrava-0740151b3/',
   github: 'https://github.com/JaswanthRamN',
 };
@@ -12,7 +11,7 @@ export const PERSONAL_INFO = {
 // Hero Section
 export const HERO = {
   headline: 'Turning data into decisions that drive business outcomes',
-  subheadline: 'Data Analyst with 4+ years building analytics systems that reduce reporting overhead, improve forecast accuracy, and deliver measurable cost savings.',
+  subheadline: 'Data Analyst with 4+ years in sales, operations and supply chain analytics. I connect CRM and ERP data, automate reporting, and build the dashboards teams use to decide.',
   impactStats: [
     { value: '45%', label: 'reduction in manual reporting time' },
     { value: '500K+', label: 'records processed monthly' },
@@ -188,6 +187,12 @@ export const SKILLS = {
     'Hypothesis Testing',
     'A/B Testing',
   ],
+  'Business Systems': [
+    'Salesforce (CRM)',
+    'NetSuite (ERP)',
+    'CRM & ERP Data Integration',
+    'Stakeholder Reporting',
+  ],
   'Machine Learning': [
     'Random Forest',
     'Gradient Boosting',
@@ -202,14 +207,13 @@ export const EXPERIENCE = [
   {
     role: 'Data Analyst',
     organization: 'Rishi Inc',
-    location: 'United States',
+    location: 'Baltimore, MD',
     period: 'Mar 2024 – Present',
     responsibilities: [
-      'Built and automated Power BI dashboards used by stakeholders across the organization, owning end-to-end delivery from requirements and data validation to refresh SLAs',
-      'Designed SQL pipelines integrating multiple data sources to consolidate reporting and improve data accuracy',
-      'Developed Python-based ETL pipelines for data cleaning, validation, and transformation',
-      'Deployed scheduled workflows with data quality checks supporting daily dashboard refresh requirements',
-      'Delivered ad-hoc analyses and stakeholder-ready insights for cost optimization and performance initiatives',
+      'Build SQL, Python and dbt pipelines that bring Salesforce CRM and NetSuite ERP data together into one reporting layer',
+      'Build and maintain Power BI and Tableau dashboards used by stakeholders, from requirements and data validation through scheduled refresh',
+      'Set up automated data-quality monitoring so data issues are caught before they reach a dashboard',
+      'Deliver ad-hoc analyses and stakeholder-ready insights for cost optimization and performance initiatives',
     ],
   },
   {
@@ -244,6 +248,7 @@ export const EDUCATION = [
     degree: 'Master of Science in Information Systems',
     institution: 'University of Maryland, Baltimore County (UMBC)',
     location: 'Baltimore, MD',
+    period: 'Dec 2024 · STEM-designated',
   },
   {
     degree: 'Bachelor of Technology in Automobile Engineering',

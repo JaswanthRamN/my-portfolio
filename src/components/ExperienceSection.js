@@ -141,6 +141,7 @@ function EducationCard({ edu, index }) {
             </h4>
             <p className="text-gray-400 text-sm mb-1">{edu.institution}</p>
             <p className="text-gray-600 text-xs font-medium">{edu.location}</p>
+            {edu.period && <p className="text-cyan-400/70 text-xs font-medium mt-1">{edu.period}</p>}
           </div>
         </div>
       </div>

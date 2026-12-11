@@ -3,7 +3,7 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { PERSONAL_INFO } from '@/utils/constants';
-import { FaLinkedin, FaGithub, FaEnvelope, FaPhone, FaMapMarkerAlt, FaArrowRight } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaMapMarkerAlt, FaArrowRight } from 'react-icons/fa';
 import { AnimatedSection, AnimatedItem } from './AnimatedSection';
 
 const contactItems = [
@@ -14,14 +14,6 @@ const contactItems = [
     isLink: true,
     getHref: (info) => `mailto:${info.email}`,
     getValue: (info) => info.email,
-  },
-  {
-    icon: FaPhone,
-    label: 'Phone',
-    color: '#7b61ff',
-    isLink: true,
-    getHref: (info) => `tel:${info.phone}`,
-    getValue: (info) => info.phone,
   },
   {
     icon: FaMapMarkerAlt,

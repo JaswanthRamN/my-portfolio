@@ -4,7 +4,6 @@ import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { SKILLS } from '@/utils/constants';
 import { AnimatedSection, AnimatedItem } from './AnimatedSection';
-import RadarChart from './RadarChart';
 
 const categoryConfig = {
   'Data Analysis & Reporting': {
@@ -33,6 +32,15 @@ const categoryConfig = {
         <ellipse cx="12" cy="5" rx="9" ry="3" />
         <path d="M21 12c0 1.66-4.03 3-9 3s-9-1.34-9-3" />
         <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
+      </svg>
+    ),
+  },
+  'Business Systems': {
+    color: '#f59e0b',
+    icon: (
+      <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+        <rect x="3" y="7" width="18" height="13" rx="2" />
+        <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" strokeLinecap="round" />
       </svg>
     ),
   },
@@ -145,42 +153,30 @@ export default function SkillsSection() {
           </AnimatedItem>
           <AnimatedItem>
             <h2 className="section-title">
-              Technical <span className="gradient-text">Arsenal</span>
+              Skills and <span className="gradient-text">tools</span>
             </h2>
           </AnimatedItem>
           <AnimatedItem>
             <p className="section-subtitle mx-auto">
-              A comprehensive toolkit spanning the full analytics pipeline — from data extraction
-              and transformation to modeling, visualization, and insight delivery.
+              The tools I use day to day, from pulling and cleaning data to modeling it and
+              putting it in front of decision makers.
             </p>
           </AnimatedItem>
         </AnimatedSection>
 
-        {/* Two-column layout: Radar Chart + Skills Grid */}
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          {/* Radar Chart */}
-          <div className="flex justify-center order-2 lg:order-1">
-            <div className="relative">
-              {/* Outer glow ring */}
-              <div className="absolute inset-[-30px] rounded-full bg-gradient-to-br from-cyan-500/[0.03] to-purple-500/[0.03] blur-xl" />
-              <RadarChart size={400} />
-            </div>
-          </div>
-
-          {/* Skills Grid */}
-          <div className="space-y-5 order-1 lg:order-2">
-            {Object.entries(SKILLS).map(([category, skills], index) => (
-              <SkillCategory
-                key={category}
-                category={category}
-                skills={skills}
-                config={categoryConfig[category]}
-                delay={index * 0.08}
-                isActive={activeCategory === category}
-                onClick={() => setActiveCategory(activeCategory === category ? null : category)}
-              />
-            ))}
-          </div>
+        {/* Skills Grid */}
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5">
+          {Object.entries(SKILLS).map(([category, skills], index) => (
+            <SkillCategory
+              key={category}
+              category={category}
+              skills={skills}
+              config={categoryConfig[category]}
+              delay={index * 0.08}
+              isActive={activeCategory === category}
+              onClick={() => setActiveCategory(activeCategory === category ? null : category)}
+            />
+          ))}
         </div>
       </div>
     </section>

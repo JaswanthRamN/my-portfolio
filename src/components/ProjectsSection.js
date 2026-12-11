@@ -229,17 +229,51 @@ export default function ProjectsSection() {
           </AnimatedItem>
           <AnimatedItem>
             <p className="section-subtitle mx-auto">
-              Analytics projects delivering measurable business impact through data pipelines,
-              modeling, and interactive visualization.
+              Each project starts with a business question and ends with an answer. All use synthetic or public data.
             </p>
           </AnimatedItem>
         </AnimatedSection>
 
-        {/* Projects */}
+        {/* Featured projects */}
         <div className="space-y-10 max-w-6xl mx-auto">
-          {PROJECTS.map((project, index) => (
+          {PROJECTS.slice(0, 4).map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
+        </div>
+
+        {/* More projects */}
+        <div className="max-w-6xl mx-auto mt-20">
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">More projects</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {PROJECTS.slice(4).map((project) => (
+              <a
+                key={project.id}
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block p-6 rounded-2xl bg-dark-800/30 border border-dark-700/30 hover:border-cyan-500/30 transition-colors"
+              >
+                <div className="flex items-start justify-between gap-4 mb-2">
+                  <h4 className="font-bold text-white group-hover:text-cyan-300 transition-colors">{project.title}</h4>
+                  <FaGithub className="w-4 h-4 text-gray-500 group-hover:text-cyan-300 flex-shrink-0 mt-1" aria-label="View on GitHub" />
+                </div>
+                <p className="text-sm text-gray-400 leading-relaxed mb-4">{project.tagline}</p>
+                <div className="flex flex-wrap gap-x-6 gap-y-2 mb-4">
+                  {Object.entries(project.metrics).map(([key, value]) => (
+                    <div key={key}>
+                      <div className="text-sm font-semibold text-gray-200">{value}</div>
+                      <div className="text-[10px] text-gray-600 uppercase tracking-[0.15em]">{key}</div>
+                    </div>
+                  ))}
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {project.stack.map((tech) => (
+                    <span key={tech} className="tag">{tech}</span>
+                  ))}
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
