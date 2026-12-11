@@ -2,7 +2,7 @@
 
 Personal portfolio site for a Data Analyst, built with Next.js, Tailwind CSS and Framer Motion and deployed on Vercel.
 
-**Live:** https://my-portfolio-iota-sable-42.vercel.app
+**Live:** https://jaswanth-ram-nagabhyrava.vercel.app
 
 ## Run locally
 
