@@ -17,10 +17,25 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 })
 
+const SITE_URL = 'https://jaswanth-ram-nagabhyrava.vercel.app'
+
 export const metadata = {
+  metadataBase: new URL(SITE_URL),
   title: `${SITE_NAME} | Data Analyst Portfolio`,
   description: SITE_DESCRIPTION,
   icons: { icon: '/favicon.ico' },
+  openGraph: {
+    type: 'website',
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: `${SITE_NAME} | Data Analyst Portfolio`,
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${SITE_NAME} | Data Analyst Portfolio`,
+    description: SITE_DESCRIPTION,
+  },
 }
 
 export default function RootLayout({ children }) {

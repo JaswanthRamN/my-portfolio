@@ -25,7 +25,9 @@ All site content lives in [`src/utils/constants.js`](src/utils/constants.js):
 | `EXPERIENCE` | Work history |
 | `EDUCATION` | Degrees |
 
-When you add a project, copy the repository URL exactly as GitHub shows it. Some repo names end in a hyphen, and a link missing that hyphen returns a 404.
+When you add a project, copy the repository URL exactly as GitHub shows it.
+
+The link preview image shown on LinkedIn, Slack and other sites is `src/app/opengraph-image.png` (1200×630).
 
 ## Deploy
 
