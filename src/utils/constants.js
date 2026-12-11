@@ -250,4 +250,4 @@ export const EDUCATION = [
 
 // Site Metadata
 export const SITE_NAME = 'Jaswanth Ram Nagabhyrava';
-export const SITE_DESCRIPTION = 'Data Analyst specializing in SQL, Python, Power BI, and ETL pipelines';
+export const SITE_DESCRIPTION = 'Data Analyst turning business data into dashboards and decisions: SQL, Python, Power BI, supply chain analytics.';
