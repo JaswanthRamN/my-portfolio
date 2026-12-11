@@ -134,11 +134,29 @@ function ProjectCard({ project, index }) {
               </div>
             </div>
 
+            {/* Key Findings */}
+            {project.findings && (
+              <div className="mb-8 p-5 rounded-xl border border-cyan-500/20" style={{ background: 'rgba(0, 212, 255, 0.04)' }}>
+                <h4 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-300/80 mb-4">
+                  What I found
+                  <span className="normal-case tracking-normal font-medium text-gray-500">(synthetic data)</span>
+                </h4>
+                <ul className="space-y-3">
+                  {project.findings.map((point, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-cyan-400/70 flex-shrink-0" />
+                      <span className="text-gray-300 leading-relaxed text-sm">{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             {/* Impact Points */}
             <div className="mb-8">
               <h4 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-400/70 mb-4">
                 <FaChartLine className="w-3.5 h-3.5" />
-                Impact
+                {project.findings ? 'What I built' : 'Impact'}
               </h4>
               <ul className="space-y-3">
                 {project.impact.map((point, i) => (
