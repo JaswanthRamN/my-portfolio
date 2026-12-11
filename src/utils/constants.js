@@ -197,8 +197,8 @@ export const SKILLS = {
 export const EXPERIENCE = [
   {
     role: 'Data Analyst',
-    organization: 'Nimbus Labs LLC',
-    location: 'Baltimore, MD',
+    organization: 'Rishi Inc',
+    location: 'United States',
     period: 'Mar 2024 – Present',
     responsibilities: [
       'Built and automated Power BI dashboards used by stakeholders across the organization, owning end-to-end delivery from requirements and data validation to refresh SLAs',
