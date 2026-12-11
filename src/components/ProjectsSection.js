@@ -85,6 +85,17 @@ function ProjectCard({ project, index }) {
                 <p className="text-gray-400 text-lg leading-relaxed">
                   {project.tagline}
                 </p>
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 mt-4 px-4 py-2 rounded-lg text-sm font-semibold text-dark-950 bg-cyan-400 hover:bg-cyan-300 transition-colors"
+                  >
+                    <FaExternalLinkAlt className="w-3.5 h-3.5" />
+                    Try the live demo
+                  </a>
+                )}
               </div>
               {project.github && (
                 <motion.a

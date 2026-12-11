@@ -36,6 +36,7 @@ export const PROJECTS = [
     metrics: { 'fill rate': '99% → 85%', 'total cost': '≈ 3×' },
     stack: ['Python', 'PostgreSQL', 'FastAPI', 'Streamlit', 'Docker'],
     github: 'https://github.com/JaswanthRamN/supply-chain-digital-twin',
+    demo: 'https://jaswanth-supply-chain-twin.streamlit.app',
     highlights: ['Scenario analysis', 'Operations KPIs', 'Control tower dashboard'],
   },
   {
